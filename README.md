@@ -15,4 +15,10 @@ This is a project where I learn CAD and design different types of underwater cor
 <br>
 <br>
 
+### starfish:
+<img width="3296" height="2547" alt="starfish_front" src="https://github.com/user-attachments/assets/cc05bca8-9725-40f7-8092-16d9b7347299" />
+<img width="3296" height="2547" alt="starfish_side" src="https://github.com/user-attachments/assets/82042064-f420-478c-acb7-5359224036b1" />
+<br>
+<br>
+
 **Thank You!**

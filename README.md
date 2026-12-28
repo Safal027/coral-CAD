@@ -1,6 +1,16 @@
 # coral-CAD
 This is a project where I learn CAD and design different types of underwater corals using onshape.
 
+<br>
+
+## Link to Documents
++ [coral-1](https://cad.onshape.com/documents/3ccab7a7ba2426c81d04d2fd/w/f639bbfa60aeafd2fd7af0ab/e/9dbe225c45cce2328c5af2bb)
++ [coral-2](https://cad.onshape.com/documents/66e8d96c886484088c256312/w/042c6badf2a53fb9c15f2aa1/e/f37f83cf4caee1f880dc2a6d)
++ [starfish](https://cad.onshape.com/documents/e3779926bec57fd057ce2aaa/w/8104a974cc46f6e3029055dd/e/a9a52f90a374dce9cede77fa)
++ [coral_combined](https://cad.onshape.com/documents/21b3edbfad59d097afea4522/w/088c8a38a1ec271ec3a6ca5b/e/5267078dabe3b56dd927891f)
+
+<br>
+
 ## Visuals
 ### coral-1:
 <img width="3296" height="2547" alt="coral-1_front" src="https://github.com/user-attachments/assets/b960f67f-25f5-404a-ae60-09807b87cbbe" />
@@ -27,5 +37,4 @@ This is a project where I learn CAD and design different types of underwater cor
 <br>
 <br>
 
-
-**Thank You!**
+***Thank You!***
